@@ -99,10 +99,10 @@ hide:
 <p class="width-40 margin02">
 前の裁判では、本人訴訟により敗訴しました（労働判例ジャーナル No.163 に掲載）。けれども、裁判を通じて、ＥＮＥＯＳが通報者に「法改正があった」「豪州子会社が本社の代わりに返金を受けた」と説明していた事実が明確になりました。そして、上記でも示したとおり、その事実の存在が確認できません。</p>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報窓口は機能しているか</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">通報窓口の機能性</p>
 
 <p class="width-40 margin02">
-通報に対して行った措置に、事実の存在が確認できない「不明点」がある。</p>
+</p>
 
 
 </div>
