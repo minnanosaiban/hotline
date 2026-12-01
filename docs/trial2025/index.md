@@ -166,10 +166,10 @@ hide:
 <div class="doc-rows" markdown>
 
 <details class="doc-acc" id="naiyo-shokaisho" markdown>
-<summary>2025年12月5日　照会書（内容証明）</summary>
+<summary>2026年11月5日　照会書（内容証明）</summary>
 <div class="doc-body" markdown>
 
-送付：2025年12月5日　受取：2025年12月6日
+送付：2026年11月5日　受取：2025年11月6日
 
 公開準備中です。
 
@@ -177,10 +177,10 @@ hide:
 </details>
 
 <details class="doc-acc" id="naiyo-kaitosho" markdown>
-<summary>2025年12月19日　回答書（内容証明）</summary>
+<summary>2026年11月19日　回答書（内容証明）</summary>
 <div class="doc-body" markdown>
 
-送付：2025年12月19日　受取：2025年12月20日
+送付：2026年11月19日　受取：2026年11月20日
 
 公開準備中です。
 
