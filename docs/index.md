@@ -80,7 +80,7 @@ hide:
 <path class="unk" d="M704,120 H738 V385 H704" marker-end="url(#mf-g)"/>
 <path class="unk" d="M496,385 H264" marker-end="url(#mf-g)"/>
 <path class="line red" d="M380,448 V392" marker-end="url(#mf-r)"/>
-<g class="unknown blue"><rect x="-50" y="235" width="144" height="34" rx="17"/><text x="22" y="252">子会社が返金？</text></g>
+<g class="unknown blue"><rect x="-50" y="221" width="144" height="62" rx="22"/><text x="22" y="240">子会社が送金</text><text x="22" y="264">不正な記録？</text></g>
 <g class="unknown"><rect x="318" y="436" width="124" height="34" rx="17"/><text x="380" y="454">不明点！</text></g>
 </svg>
 </div>
@@ -107,7 +107,7 @@ hide:
 <p class="larger width-40 margin02 agree-gap bar-title home-head">これでいいのか！通報窓口</p>
 
 <p class="width-40 margin02">
-
+要するに、通報をしたら、「不正なことをして問題を誤魔化した」という疑念があるのです。その疑念について、通報者がいくら指摘しても、ＥＮＥＯＳは「不正にはあたらず解決済み。通報制度は通報者の疑問に答えるためのものではないから、個別には回答しない」と答えるだけでした。
 </p>
 
 
