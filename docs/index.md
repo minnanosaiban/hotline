@@ -99,9 +99,15 @@ hide:
 <p class="width-40 margin02">
 前の裁判では、本人訴訟により敗訴しました（労働判例ジャーナル No.163 に掲載）。けれども、裁判を通じて、ＥＮＥＯＳが通報者に「法改正があった」「豪州子会社が本社の代わりに返金を受けた」と説明していた事実が明確になりました。そして、上記でも示したとおり、その事実の存在が確認できません。</p>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報窓口の機能性</p>
+<p class="width-40 margin01">
+・2021年提訴…通報に対して調査をしなかったこと等が争点<br>
+・2024年提訴…通報に対する措置を通報者に通知しなかったことが争点
+</p>
+
+<p class="larger width-40 margin02 agree-gap bar-title home-head">これでいいのか！通報窓口</p>
 
 <p class="width-40 margin02">
+
 </p>
 
 
