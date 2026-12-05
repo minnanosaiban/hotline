@@ -32,7 +32,7 @@ hide:
 
 <div markdown>
 <p class="width-40 issue-lead sec-title">
-通報後が問題
+通報対応のなかに不正？
 </p>
 
 <p class="larger width-40 margin02 agree-gap bar-title home-head">通報後に不正！？</p>
