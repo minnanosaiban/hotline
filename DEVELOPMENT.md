@@ -41,7 +41,7 @@ python -m venv .venv
 
 1. ビルドを確認する（失敗したら push しない）
 2. コミットして `git push` する（強制 push はしない。通信エラーなら 5 秒おきに最大 3 回まで再試行）
-3. `scripts/wait_deploy.ps1` で公開の完了を待つ（GitHub CLI の `gh` が要る。4 分止まったら自動で 1 回やり直す。やり直しても終わらないときは Actions の URL を出して止まる。旧版は公開されたまま）
+3. `scripts/wait_deploy.ps1` で公開の完了を待つ（GitHub CLI の `gh` が要る。4 分止まったとき、または失敗したときは、自動で 1 回やり直す。やり直しても終わらない・失敗するときは Actions の URL を出して止まる。旧版は公開されたまま）
 4. `scripts/indexnow_ping.ps1` で Bing などに更新を通知する（失敗しても止まらない）
 
 ### 予備: MkDocs でビルドする
@@ -115,7 +115,7 @@ python scripts/add_pdf.py <元のPDF> <ENEOS側|通報者側|裁判所> <YYYY-MM
 - 半角の「ENEOS」と「エネオス」を、`<title>`・説明文・フッターに併記しています
 - 検索結果に出したくないページ: front matter に `robots: noindex, nofollow`。そのページはサイトマップにも載りません（`overrides/sitemap.xml`）
 - `docs/robots.txt` は、サブパス（`/hotline/`）に置いても検索エンジンに読まれません。害はないので残してあります
-- Googlebot が読むＨＴＭＬは先頭 2MB までです。`trial2024/index.html` は約 860KB（2026-09-24）なので、2MB に近づいたらページを分けます
+- Googlebot が読むＨＴＭＬは先頭 2MB までです。`trial2024/index.html` は約 880KB（897,551 バイト、2026-12-01）なので、2MB に近づいたらページを分けます
 
 公開後にやること:
 
@@ -151,4 +151,5 @@ Zensical と MkDocs の両方で動かすための落とし穴です。
 - 運営者ページ: フッターのリンク先は `tomo`（`https://minnanosaiban.github.io/tomo/`）です。このサイトの `about/`（noindex）を残すかは未定です
 - 2026年提訴（`docs/.trial2026/`）の公開を再開するときは、フォルダ名を `trial2026/` に戻し、`mkdocs.yml` の nav と各ページの年別リンク（`trial-year-nav`）を元に戻します
 - 旧サイトとの重複: 旧 `hotline` は `tomo` に名前が変わりました。Bing には、旧名のリポジトリのページが残っています
+- 2025年提訴（`docs/trial2025/`）は公開準備中です。nav の表記は「2025年……」で、提訴したら「2025年提訴」に直します（`mkdocs.yml` のコメントも参照）
 - `eneos-saiban` にまだ頼っているのは、`dai5` 本文中の ChatGPT ページへのリンクだけです
