@@ -70,7 +70,8 @@ hide:
 <text class="node-t" x="160" y="408">豪州子会社</text>
 <text class="node-t" x="600" y="378">豪州</text>
 <text class="node-t" x="600" y="408">税務当局</text>
-<g class="unknown blue"><rect x="310" y="6" width="140" height="34" rx="17"/><text x="380" y="23">通報がきっかけ</text></g>
+<g class="unknown blue"><rect x="310" y="6" width="140" height="34" rx="17"/><text x="380" y="23">これが通報内容</text></g>
+<path class="line" d="M380,44 V62" marker-end="url(#mf-a)"/>
 <text class="lab" x="380" y="72">通報者の手続きで</text>
 <text class="lab" x="380" y="96">豪州消費税を支払っていた</text>
 <path class="line thick" d="M264,120 H496" marker-end="url(#mf-a)"/>
@@ -81,7 +82,7 @@ hide:
 <path class="unk" d="M496,385 H264" marker-end="url(#mf-g)"/>
 <path class="line red" d="M380,448 V392" marker-end="url(#mf-r)"/>
 <g class="unknown blue"><rect x="-50" y="221" width="144" height="62" rx="22"/><text x="22" y="240">子会社が送金</text><text x="22" y="264">不正な記録？</text></g>
-<g class="unknown"><rect x="318" y="436" width="124" height="34" rx="17"/><text x="380" y="454">不明点！</text></g>
+<g class="unknown"><rect x="298" y="436" width="164" height="34" rx="17"/><text x="380" y="454">これが不明点！</text></g>
 </svg>
 </div>
 
