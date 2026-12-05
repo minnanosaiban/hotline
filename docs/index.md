@@ -49,7 +49,7 @@ hide:
 
 <div class="fig">
 
-<svg viewBox="-56 -50 856 570" role="img" aria-label="ENEOS、豪州企業、豪州子会社、豪州税務当局の間のお金の流れ">
+<svg viewBox="-56 -83 856 603" role="img" aria-label="ENEOS、豪州企業、豪州子会社、豪州税務当局の間のお金の流れ">
 <defs>
 <marker id="mf-a" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path class="arrow-main" d="M0,0 L10,5 L0,10 z"/></marker>
 <marker id="mf-r" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto-start-reverse"><path class="arrow-red" d="M0,0 L10,5 L0,10 z"/></marker>
