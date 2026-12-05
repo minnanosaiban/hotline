@@ -70,8 +70,8 @@ hide:
 <text class="node-t" x="160" y="408">豪州子会社</text>
 <text class="node-t" x="600" y="378">豪州</text>
 <text class="node-t" x="600" y="408">税務当局</text>
-<g class="unknown blue"><rect x="310" y="-46" width="140" height="34" rx="17"/><text x="380" y="-29">これが通報内容</text></g>
-<path class="line" d="M380,-12 V32" marker-end="url(#mf-a)"/>
+<g class="unknown blue"><rect x="310" y="-33" width="140" height="34" rx="17"/><text x="380" y="-16">これが通報内容</text></g>
+<path class="line" d="M380,1 V45" marker-end="url(#mf-a)"/>
 <text class="lab" x="380" y="72">通報者の手続きで</text>
 <text class="lab" x="380" y="96">豪州消費税を支払っていた</text>
 <path class="line thick" d="M264,120 H496" marker-end="url(#mf-a)"/>
