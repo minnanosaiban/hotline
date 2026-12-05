@@ -81,7 +81,7 @@ hide:
 <path class="unk" d="M704,120 H738 V385 H704" marker-end="url(#mf-g)"/>
 <path class="unk" d="M496,385 H264" marker-end="url(#mf-g)"/>
 <path class="line red" d="M380,448 V392" marker-end="url(#mf-r)"/>
-<g class="unknown blue"><rect x="-78" y="209" width="200" height="86" rx="22"/><text x="22" y="228">通報に対する措置！？</text><text x="22" y="252">通報後に子会社が送金</text><text x="22" y="276">記録も不正か？</text></g>
+<g class="unknown blue"><rect x="-78" y="221" width="200" height="62" rx="22"/><text x="22" y="240">通報に対する措置！？</text><text x="22" y="264">通報後に子会社が送金</text></g>
 <g class="unknown"><rect x="298" y="436" width="164" height="34" rx="17"/><text x="380" y="454">これが不明点！</text></g>
 </svg>
 </div>
