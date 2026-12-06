@@ -32,10 +32,10 @@ hide:
 
 <div markdown>
 <p class="width-40 issue-lead sec-title">
-通報対応のなかに不正？
+通報対応で不正？
 </p>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報後に不正！？</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">不通報の後に不正！？</p>
 <p class="width-40 margin02">
 問題にしているのは、通報後の会社の対応です。豪州消費税を支払っているという通報を受けた後、ＥＮＥＯＳは、通報者に、自社が支払った豪州消費税については自社の子会社から返金を受けたと通知しました。</p>
 
