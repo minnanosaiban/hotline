@@ -31,11 +31,8 @@ hide:
 </p>
 
 <div markdown>
-<p class="width-40 issue-lead sec-title">
-会社が行った通報対応に<br>不正の存在の疑い
-</p>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報の後に不正！？</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">会社の通報対応にに不正！？</p>
 <p class="width-40 margin02">
 問題にしているのは、通報後の会社の対応です。豪州消費税を支払っているという通報を受けた後、ＥＮＥＯＳは、通報者に、自社が支払った豪州消費税については自社の子会社から返金を受けたと通知しました。</p>
 
@@ -45,7 +42,7 @@ hide:
 <p class="width-40 margin02">通報後、通報者は通報内容に関する情報から遮断され、そのうえで、存在が確認できないことを事実であるかのように伝えられていました。</p>
 
 <div class="money-fig">
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報後のお金の流れ</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">通報後のお金の流れに不明点！</p>
 
 <div class="fig">
 
@@ -86,7 +83,7 @@ hide:
 </svg>
 </div>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">通報後に何をしたか</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">通報者に対する通知について</p>
 
 <div class="notes">
 <div class="note">ＥＮＥＯＳの<span class="q">「豪州子会社からの返金で精算した」</span>と通報者に通知<p class="but">しかし、お金の流れに不明点がある</p></div>
@@ -95,7 +92,7 @@ hide:
 </div>
 </div>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">前の裁判について</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">前の裁判で明確になったこと</p>
 
 <p class="width-40 margin02">
 前の裁判では、本人訴訟により敗訴しました（労働判例ジャーナル No.163 に掲載）。けれども、裁判を通じて、ＥＮＥＯＳが通報者に「法改正があった」「豪州子会社が本社の代わりに返金を受けた」と説明していた事実が明確になりました。そして、上記でも示したとおり、その事実の存在が確認できません。</p>
