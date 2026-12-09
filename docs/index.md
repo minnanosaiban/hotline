@@ -44,6 +44,9 @@ hide:
 <div class="money-fig">
 <p class="larger width-40 margin02 agree-gap bar-title home-head">通報後のお金の流れに不明点！</p>
 
+<p class="width-40 margin02">
+会社が行った通報対応のなかに存在する「不明点」については、依然として説明されず、このままでは、通報を受けて不正を重ねたという疑念が拭えません。</p>
+
 <div class="fig">
 
 <svg viewBox="-92 -83 892 603" role="img" aria-label="ENEOS、豪州企業、豪州子会社、豪州税務当局の間のお金の流れ">
@@ -84,6 +87,9 @@ hide:
 </div>
 
 <p class="larger width-40 margin02 agree-gap bar-title home-head">通報者に対する通知について</p>
+
+<p class="width-40 margin02">
+通報者に対して通知された内容には、その根拠事実が見当たらないものがありました。</p>
 
 <div class="notes">
 <div class="note">ＥＮＥＯＳの<span class="q">「豪州子会社からの返金で精算した」</span>と通報者に通知<p class="but">しかし、お金の流れに不明点がある</p></div>
