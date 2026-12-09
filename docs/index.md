@@ -32,8 +32,6 @@ hide:
 
 <div markdown>
 
-# 不正で問題を誤魔化した！？
-
 <p class="larger width-40 margin02 agree-gap bar-title home-head">会社の通報対応に不正！？</p>
 <p class="width-40 margin02">
 問題にしているのは、通報後の会社の対応です。豪州消費税を支払っているという通報を受けた後、ＥＮＥＯＳは、通報者に、自社が支払った豪州消費税については自社の子会社から返金を受けたと通知しました。</p>
@@ -90,9 +88,6 @@ hide:
 
 <p class="larger width-40 margin02 agree-gap bar-title home-head">通報者に対する通知について</p>
 
-<p class="width-40 margin02">
-通報者に対して通知された内容には、その根拠事実が見当たらないものがありました。</p>
-
 <div class="notes">
 <div class="note">ＥＮＥＯＳの<span class="q">「豪州子会社からの返金で精算した」</span>と通報者に通知<p class="but">しかし、お金の流れに不明点がある</p></div>
 <div class="note"><span class="q">「豪州企業が豪州消費税を請求できる形」</span>へ契約変更（通報者には伝えず）<p class="but">しかし、豪州消費税を支払う必要はない</p></div>
@@ -113,7 +108,7 @@ hide:
 <p class="larger width-40 margin02 agree-gap bar-title home-head">これでいいのか！通報窓口</p>
 
 <p class="width-40 margin02">
-要するに、通報をしたら、「不正で問題を誤魔化した」という疑念が拭えない状況なのです。その疑念について、通報者がいくら指摘しても、ＥＮＥＯＳは「通報制度は通報者の疑問に答えるためのものではないから、個別には回答しない」と答えるだけです。
+要するに、通報をしたら、<b><span class="text-warn">「不正で問題を誤魔化した」</span></b>という疑念が拭えない状況なのです。その疑念について、通報者がいくら指摘しても、ＥＮＥＯＳは「通報制度は通報者の疑問に答えるためのものではないから、個別には回答しない」と答えるだけです。
 </p>
 
 
