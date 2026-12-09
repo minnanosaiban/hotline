@@ -32,7 +32,7 @@ hide:
 
 <div markdown>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">会社の通報対応にに不正！？</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">会社の通報対応に不正！？</p>
 <p class="width-40 margin02">
 問題にしているのは、通報後の会社の対応です。豪州消費税を支払っているという通報を受けた後、ＥＮＥＯＳは、通報者に、自社が支払った豪州消費税については自社の子会社から返金を受けたと通知しました。</p>
 
