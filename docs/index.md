@@ -95,7 +95,7 @@ hide:
 </div>
 </div>
 
-<p class="larger width-40 margin02 agree-gap bar-title home-head">裁判で明確になったこと</p>
+<p class="larger width-40 margin02 agree-gap bar-title home-head">裁判で明確になった事実</p>
 
 <p class="width-40 margin02">
 通報者は、本人訴訟で2度提訴し、いずれも請求は認められませんでした（労働判例ジャーナル No.163 に掲載）。けれども、裁判を通じて、ＥＮＥＯＳが通報者に「法改正があった」「豪州子会社が本社の代わりに返金を受けた」と説明していたことは明確になりました。</p>
