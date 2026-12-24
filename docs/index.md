@@ -102,12 +102,14 @@ hide:
 
 <p class="width-40 margin02">
 会社は、存在が確認できない内容を事実であるかのように通報者へ通知しました。一方で、通報後に行った契約変更は通知しませんでした。</p>
-
 <div class="notes">
 <div class="note"><span class="q">「豪州子会社が本社の代わりに返金を受けた」</span>と通報者に通知<p class="but">しかし、お金の流れに不明点がある</p></div>
 <div class="note"><span class="q">「豪州企業が豪州消費税を請求できる形」</span>へ契約変更（通報者には伝えず）<p class="but">しかし、豪州消費税を支払う必要はない</p></div>
 <div class="note">豪州消費税支払いに関して、<span class="q">「法改正があったため」</span>と通報者に通知<p class="but">しかし、該当の法改正は見つからない</p></div>
 </div>
+
+<p class="width-40 margin02">
+これでは、通報者は是正されたかどうかを判断できず、自分で確かめ続けるしかありません。これが、通報者が疲弊する理由です。</p>
 </div>
 
 <p class="larger width-40 margin02 agree-gap bar-title home-head">裁判で明確になった事実</p>
